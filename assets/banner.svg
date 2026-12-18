@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0A1F44"/><stop offset="1" stop-color="#14306b"/>
+  </linearGradient></defs>
+  <rect width="1200" height="320" fill="url(#g)"/>
+  <polygon points="150,60 168,118 228,118 180,152 198,210 150,176 102,210 120,152 72,118 132,118" fill="#C9A227"/>
+  <text x="280" y="150" font-family="sans-serif" font-size="72" font-weight="700" fill="#FFFFFF">North<tspan fill="#C9A227">Create</tspan> Studio</text>
+  <text x="284" y="205" font-family="sans-serif" font-size="28" fill="#D8E1F2">Open-source creative suite · Photo · Vector · Video · Motion · Audio · PDF · Layout · Web</text>
+  <text x="284" y="250" font-family="sans-serif" font-size="22" fill="#C9A227">Zero-install Python · EN / বাংলা · MIT</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <rect width="1200" height="520" fill="#F4F6FB"/>
+  <text x="40" y="50" font-family="sans-serif" font-size="32" font-weight="700" fill="#0A1F44">NorthCreate Studio architecture</text>
+  <g font-family="sans-serif" font-size="20" fill="#0A1F44">
+    <rect x="40" y="80" width="340" height="70" rx="14" fill="#0A1F44"/>
+    <text x="60" y="123" fill="#FFFFFF">Desktop GUI (tkinter)</text>
+    <rect x="430" y="80" width="340" height="70" rx="14" fill="#0A1F44"/>
+    <text x="450" y="123" fill="#FFFFFF">Local web UI (EN/BN)</text>
+    <rect x="820" y="80" width="340" height="70" rx="14" fill="#0A1F44"/>
+    <text x="840" y="123" fill="#FFFFFF">CLI / library / agents</text>
+    <rect x="40" y="200" width="1120" height="150" rx="14" fill="#FFFFFF" stroke="#C9A227" stroke-width="3"/>
+    <text x="60" y="240" font-weight="700">10 stdlib engines</text>
+    <text x="60" y="280">NorthPhoto · NorthVector · NorthCut · NorthMotion · NorthWave</text>
+    <text x="60" y="315">NorthPDF · NorthPress · NorthCatalog · NorthWeb · NorthEncode</text>
+    <rect x="40" y="390" width="540" height="80" rx="14" fill="#FFFFFF" stroke="#0A1F44"/>
+    <text x="60" y="438">Project .ncproj.json + undo history</text>
+    <rect x="620" y="390" width="540" height="80" rx="14" fill="#C9A227"/>
+    <text x="640" y="438">Open exports: SVG · WAV · PDF · SRT · HTML · ffmpeg</text>
+  </g>
+</svg>
