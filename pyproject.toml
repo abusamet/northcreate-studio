@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "northcreate-studio"
+version = "0.1.0"
+description = "Open-source creative suite for PC: photo, vector, video, motion, audio, PDF, layout, catalog, web, encoder"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["creative-suite", "photo-editor", "vector", "video-editor", "pdf", "open-source"]
+
+[project.scripts]
+northcreate = "northcreate.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
