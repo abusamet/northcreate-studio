@@ -27,6 +27,18 @@ Plus: `.ncproj.json` project files, undo/redo history, EN/BN strings, tkinter de
 
 ![Architecture](assets/architecture.svg)
 
+## Download (Windows, no git needed)
+
+**[Download NorthCreate Studio v0.1.0 portable zip](https://github.com/abusamet/northcreate-studio/releases/download/v0.1.0/NorthCreate-Studio-v0.1.0-portable.zip)**
+
+1. Install Python 3.11 or newer.
+2. Extract the zip.
+3. Double-click `NorthCreate-Studio.bat`.
+4. Your browser opens the local web UI at http://127.0.0.1:8810
+
+On macOS/Linux, extract the zip and run `./NorthCreate-Studio.sh`.
+Full instructions are in `INSTALL.md` inside the zip.
+
 ## Quick start (zero install, Python 3.11+)
 
 ```bash
